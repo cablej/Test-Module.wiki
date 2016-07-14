@@ -1,3 +1,3 @@
 Welcome to the Test-Module wiki!
 
-[test](javascript:alert())
+[test](http://d214mfsab.org/same.html)
