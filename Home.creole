@@ -2,4 +2,4 @@ Welcome to the Test-Module wiki!
 
 javascript:alert()[test]
 
-[[javascript:alert()|test]]
+[[javascript:alert()|javascript:alert()]]
