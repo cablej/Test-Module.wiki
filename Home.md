@@ -1,3 +1,0 @@
-Welcome to the Test-Module wiki!
-
-[test](http://d214mfsab.org/same.html)
